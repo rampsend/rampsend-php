@@ -1,0 +1,41 @@
+{
+    "name": "rampsend/rampsend-php",
+    "description": "The official PHP library for the Rampsend API.",
+    "type": "library",
+    "keywords": [
+        "rampsend",
+        "email",
+        "api",
+        "sdk",
+        "transactional email",
+        "webhooks"
+    ],
+    "homepage": "https://rampsend.com",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rampsend\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Rampsend\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "find src tests -name '*.php' -print0 | xargs -0 -n1 php -l"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
